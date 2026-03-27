@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { Layout } from './components/Layout';
 import { Home } from './pages/Home';
 import { Motions } from './pages/Motions';
@@ -20,6 +21,7 @@ export default function App() {
           <Route path="/youtube" element={<YoutubeAnalyzer />} />
         </Routes>
       </Layout>
+      <Analytics />
     </Router>
   );
 }
